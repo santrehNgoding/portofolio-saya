@@ -1,0 +1,149 @@
+/* ================= LAPTOP KECIL / TABLET LANDSCAPE (<= 1024px) ================= */
+@media screen and (max-width: 1024px) {
+  .hero-title {
+    font-size: 2.35rem;
+  }
+
+  .identity-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .projects-grid,
+  .cert-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ================= TABLET PORTRAIT (<= 768px) ================= */
+@media screen and (max-width: 768px) {
+  .hamburger {
+    display: inline-flex;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: #FFFFFF;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 5%;
+    gap: 16px;
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: var(--shadow-md);
+    display: none;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-cta {
+    width: 100%;
+    text-align: center;
+  }
+
+  .skills-board {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-column {
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+    padding: 36px 24px;
+  }
+
+  .skill-column:last-child {
+    border-bottom: none;
+  }
+
+  .badge-left {
+    left: -40px;
+  }
+
+  .badge-right {
+    right: -40px;
+  }
+}
+
+/* ================= PONSEL / MOBILE (<= 576px) ================= */
+@media screen and (max-width: 576px) {
+  .hero-section {
+    padding-top: 42px;
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.98rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .floating-badge {
+    display: none;
+  }
+
+  .avatar-ring {
+    width: 155px;
+    height: 155px;
+  }
+
+  .identity-banner {
+    padding: 60px 0 150px;
+  }
+
+  .identity-list li {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .section-header h2 {
+    font-size: 1.65rem;
+  }
+
+  .projects-grid,
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-box {
+    padding: 34px 20px;
+  }
+
+  .cta-box h2 {
+    font-size: 1.5rem;
+  }
+}
+
+
+@media screen and (max-width: 576px) {
+  .modal-overlay {
+    padding: 12px;
+    align-items: center;
+  }
+
+  .modal-box,
+  .modal-box-lg {
+    max-height: calc(100dvh - 24px);
+    border-radius: 16px;
+  }
+
+  .modal-cert-frame {
+    padding: 18px 14px 16px;
+  }
+
+  .modal-cert-image {
+    max-height: 46dvh;
+  }
+}
